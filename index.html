@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Responsive Products</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+body {
+    background-color: #eaeded;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #131921;
+}
+.search-box {
+    width: 100%;
+}
+
+/* Product Card */
+.product-card {
+    transition: transform 0.3s;
+}
+.product-card:hover {
+    transform: scale(1.03);
+}
+.product-card img {
+    height: 200px;
+    object-fit: contain;
+}
+.price {
+    color: #B12704;
+    font-size: 20px;
+    font-weight: bold;
+}
+.old-price {
+    text-decoration: line-through;
+    color: gray;
+    font-size: 14px;
+}
+.rating i {
+    color: #FFA41C;
+}
+.btn-cart {
+    background-color: #FFD814;
+    border: none;
+}
+.btn-cart:hover {
+    background-color: #F7CA00;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold">Amazon</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <form class="d-flex mx-lg-3 my-2 my-lg-0 flex-grow-1">
+        <input class="form-control me-2 search-box" type="search" placeholder="Search Amazon">
+        <button class="btn btn-warning">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Products -->
+<div class="container my-4">
+<h4 class="mb-3">Today’s Deals</h4>
+
+<div class="row g-4">
+
+<!-- Product -->
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/61bK6PMOC3L._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Wireless Bluetooth Headphones</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+        <small>4.5</small>
+      </div>
+
+      <div class="price">₹1,999</div>
+      <div class="old-price">₹3,499</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Product -->
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/71kduvIxBVL._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Smart Watch for Men</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star"></i>
+        <small>4.0</small>
+      </div>
+
+      <div class="price">₹2,499</div>
+      <div class="old-price">₹4,999</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<!-- Product -->
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/71Zf9uUp+GL._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">DSLR Camera</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+        <i class="bi bi-star"></i>
+        <small>3.5</small>
+      </div>
+
+      <div class="price">₹38,999</div>
+      <div class="old-price">₹45,000</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/71TPda7cwUL._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">HP 15s Laptop (8GB RAM)</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+        <i class="bi bi-star"></i>
+        <small>3.8</small>
+      </div>
+
+      <div class="price">₹52,999</div>
+      <div class="old-price">₹61,000</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/71AvQd3VzqL._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Samsung Galaxy Smartphone</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-half"></i>
+        <small>4.6</small>
+      </div>
+
+      <div class="price">₹18,499</div>
+      <div class="old-price">₹22,999</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9cYWSaBNIhOPF2gguIun1olGtIYrHAlOO7w&s" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Portable Bluetooth Speaker</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star"></i>
+        <i class="bi bi-star"></i>
+        <small>3.9</small>
+      </div>
+
+      <div class="price">₹1,299</div>
+      <div class="old-price">₹2,499</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcT5IPbDs9CA-TbjmS5jwmEOrNdwwAxkaGemGn3XlrN8gvWlhZpqWpsrWGYXCVjHWv1R2ruhg-7j53BSdtr4QOv5AR9uS_z5FiVntXaMHoO-SGKzX_x4kcxXZ5s6JiheeRBbawtXqn0&usqp=CAc" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Men Running Sports Shoes</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star"></i>
+        <small>4.2</small>
+      </div>
+
+      <div class="price">₹2,199</div>
+      <div class="old-price">₹3,999</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+
+<!-- Product -->
+<div class="col-12 col-sm-6 col-md-6 col-lg-4 col-xl-3">
+  <div class="card product-card h-100">
+    <img src="https://m.media-amazon.com/images/I/71tIrZqybrL._SX679_.jpg" class="card-img-top">
+    <div class="card-body">
+      <h6 class="card-title">Gaming Keyboard & Mouse</h6>
+
+      <div class="rating mb-1">
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <i class="bi bi-star-fill"></i>
+        <small>5.0</small>
+      </div>
+
+      <div class="price">₹1,599</div>
+      <div class="old-price">₹2,999</div>
+
+      <button class="btn btn-cart w-100 mt-2">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+</div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
